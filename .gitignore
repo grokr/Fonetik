@@ -1,0 +1,9 @@
+build/
+data/
+*.o
+*.d
+.DS_Store
+__pycache__/
+# downloaded by tools/get_data.py; no license for passing them on
+tools/freq/
+tools/norvig/
